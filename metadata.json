@@ -1,0 +1,6 @@
+{
+  "name": "cystore - Digital Products Store & Analytics Hub",
+  "description": "A modern, high-converting digital products store for eBooks, templates, and SaaS tools with Stripe & Crypto payments, official receipts, device file uploading, and real-time telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
